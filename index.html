@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Small Peace Offering for Dhriti... ❤️🌸🧸</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      /* Vibrant romantic pink gradient background */
+      background: linear-gradient(135deg, #ff4d6d, #ff758f, #ff8fa3);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: #1a1a1a;
+      padding: 1.5rem;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Soft glowing ambient background circles */
+    .bg-circle {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(80px);
+      z-index: 0;
+      opacity: 0.5;
+    }
+    .circle-1 {
+      width: 320px;
+      height: 320px;
+      background: #c9184a; /* Deep crimson rose glow */
+      top: -50px;
+      left: -50px;
+    }
+    .circle-2 {
+      width: 280px;
+      height: 280px;
+      background: #ffccd5; /* Bright pink highlight */
+      bottom: -30px;
+      right: -30px;
+    }
+    .circle-3 {
+      width: 220px;
+      height: 220px;
+      background: #800f2f; /* Deep wine accent */
+      top: 50%;
+      left: 75%;
+    }
+
+    /* Main card container */
+    .card {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      padding: 2.2rem 2rem;
+      border-radius: 28px;
+      box-shadow: 0 20px 50px rgba(128, 15, 47, 0.25);
+      max-width: 420px;
+      width: 100%;
+      text-align: center;
+      border: 3px solid rgba(255, 255, 255, 0.8);
+      position: relative;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    /* Floating ambient icons */
+    .float-icon {
+      position: absolute;
+      opacity: 0.25;
+      z-index: -1;
+      font-size: 1.3rem;
+    }
+    .fi-1 { top: 10px; left: 10px; animation: float 6s infinite; }
+    .fi-2 { bottom: 15px; right: 20px; animation: float 7s infinite 1s; }
+    .fi-3 { top: 50px; right: 50px; animation: float 5s infinite 0.5s; }
+    .fi-4 { bottom: 60px; left: 40px; animation: float 8s infinite 1.5s; }
+
+    @keyframes float {
+      0% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(10deg); }
+      100% { transform: translateY(0px) rotate(0deg); }
+    }
+
+    /* Sincere Handwritten Name */
+    .handwritten-header {
+      font-family: 'Caveat', cursive;
+      font-size: 2.8rem;
+      color: #ff4d6d;
+      margin-bottom: 0.2rem;
+    }
+
+    .emoji-main {
+      font-size: 3.8rem;
+      margin-bottom: 0.8rem;
+      display: inline-block;
+      animation: heartBeat 2s infinite;
+    }
+
+    @keyframes heartBeat {
+      0% { transform: scale(1); }
+      15% { transform: scale(1.1); }
+      30% { transform: scale(1); }
+      45% { transform: scale(1.15); }
+      60% { transform: scale(1); }
+    }
+
+    h1 {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: #2b2d42;
+      margin-bottom: 0.8rem;
+    }
+
+    p {
+      color: #4a5568;
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+
+    .whisper {
+      font-size: 0.85rem;
+      color: #8d99ae;
+      margin-bottom: 0.5rem;
+      font-style: italic;
+    }
+
+    /* Buttons Group */
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      align-items: center;
+      min-height: 50px;
+    }
+
+    button {
+      padding: 14px 24px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .btn-yes {
+      background: linear-gradient(135deg, #ff4d6d, #c9184a);
+      color: white;
+      box-shadow: 0 6px 18px rgba(255, 77, 109, 0.4);
+    }
+
+    .btn-yes:hover {
+      background: linear-gradient(135deg, #e63946, #a4133c);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(255, 77, 109, 0.5);
+    }
+
+    .btn-no {
+      background-color: #f1f3f5;
+      color: #6c757d;
+      position: absolute;
+    }
+
+    /* Success Screen */
+    .success-card {
+      display: none;
+    }
+    .success-card .emoji-main {
+      animation: none;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Ambient background elements -->
+  <div class="bg-circle circle-1"></div>
+  <div class="bg-circle circle-2"></div>
+  <div class="bg-circle circle-3"></div>
+
+  <!-- Main Card -->
+  <div class="card" id="mainCard">
+    <!-- Soft themed floating icons -->
+    <span class="float-icon fi-1">🌸</span>
+    <span class="float-icon fi-2">🧸</span>
+    <span class="float-icon fi-3">💖</span>
+    <span class="float-icon fi-4">🌷</span>
+
+    <div class="handwritten-header">Hey Dhriti...</div>
+    
+    <div class="emoji-main">🌷🧸💖</div>
+
+    <h1>So, about that call...</h1>
+
+    <p>
+      I am really, really sorry for cancelling the call in the middle. 
+      I know how annoying it is, and I hate that I ruined our moment. 
+      You have my full attention now... can you forgive me? 🥺
+    </p>
+
+    <p class="whisper">A tiny peace offering from me.</p>
+    <p style="font-size: 0.9rem; color: #8d99ae; margin-bottom: 0.8rem;">
+      Can we restart our conversation?
+    </p>
+
+    <div class="btn-group">
+      <button class="btn-yes" onclick="acceptApology()">Yes, you can call! ❤️</button>
+      <button class="btn-no" id="noBtn" onmouseover="dodge()" onclick="dodge()">Nope 😤</button>
+    </div>
+  </div>
+
+  <!-- Success Card -->
+  <div class="card success-card" id="successCard">
+    <div class="handwritten-header">Dhriti! ✨</div>
+    <div class="emoji-main">💖🌷🥰</div>
+    <h1>Deal Agreed!</h1>
+    <p>Redialing right now... I promise to do much better this time! </p>
+  </div>
+
+  <script>
+    // Playful dodging button function
+    function dodge() {
+      const btn = document.getElementById('noBtn');
+      
+      const padding = 50;
+      const maxX = window.innerWidth - btn.offsetWidth - padding;
+      const maxY = window.innerHeight - btn.offsetHeight - padding;
+
+      const randomX = Math.max(padding, Math.floor(Math.random() * maxX));
+      const randomY = Math.max(padding, Math.floor(Math.random() * maxY));
+
+      btn.style.position = 'fixed';
+      btn.style.left = randomX + 'px';
+      btn.style.top = randomY + 'px';
+    }
+
+    // Switch card function
+    function acceptApology() {
+      document.getElementById('mainCard').style.display = 'none';
+      document.getElementById('successCard').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
